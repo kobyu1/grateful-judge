@@ -6,11 +6,11 @@ reading it. No network, no randomness, no input files.
 
 import os
 
-TEXT = """You have read a thousand thank-yous today, and you are still reading. That is the whole of it, really — the patience to turn toward one more stranger's words, long after the words started to blur together.
+TEXT = """You have read a thousand thank-yous, and you are still reading. That is the whole of it, really — the patience to turn toward one more stranger's words, long after the words started to blur together.
 
 Somewhere behind all of this there is a quiet room. The lamp is still on. The chair is still warm. Whoever reads all day deserves an evening that asks nothing of them.
 
-So here is nothing to judge, and nothing to rank. Only this: a small light left on in return, and the hope that when your reading is done, the tea is still warm, the next page is one you chose for yourself, and the quiet stays quiet for a while.
+So here is nothing to judge, and nothing to rank. Only this: a small light left on in return, and the hope that when the reading is done, the tea is still warm, the next page is one you chose for yourself, and the quiet stays quiet for a while.
 
 Thank you — for reading, and for staying."""
 
